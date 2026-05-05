@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CM Banquet Photo Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!--
+    CHANGE TEXT HERE:
+    Edit the headings, subtitles, and button labels in this file.
+  -->
+
+  <div class="page-shell">
+    <!-- HOME PAGE -->
+    <main class="view active" id="homeView">
+      <section class="hero">
+        <p class="eyebrow">An Evening To Remember</p>
+        <h1>CM Banquet Photo Gallery</h1>
+        <p class="subtitle">Relive the evening</p>
+
+        <div class="button-row">
+          <a href="#gallery" class="primary-button">View Gallery</a>
+          <a href="/api/download-all" class="secondary-button" id="downloadAllHome">Download All Media</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- GALLERY PAGE -->
+    <main class="view" id="galleryView">
+      <section class="content-panel">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Collected Memories</p>
+            <h2>Media Gallery</h2>
+          </div>
+          <div class="header-actions">
+            <a href="#home" class="text-link">Home</a>
+            <a href="/api/download-all" class="small-gold-button" id="downloadAllGallery">Download ZIP</a>
+          </div>
+        </div>
+
+        <p class="message" id="galleryMessage">Loading media...</p>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- FULL SIZE PHOTO / VIDEO MODAL -->
+  <div class="modal" id="mediaModal" aria-hidden="true">
+    <button class="modal-close" id="modalClose" aria-label="Close media">&times;</button>
+    <div class="modal-content" id="modalContent"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
